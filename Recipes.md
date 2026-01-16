@@ -575,5 +575,3 @@ P.S. True Netherite tools and armor do not break.
 
 # Compass
 <img width="698" height="328" alt="image" src="https://github.com/user-attachments/assets/51b4e17b-35a0-4b16-b71b-fda68766ae79" />
-
-# 
