@@ -1,1 +1,1 @@
-# Here are the mob characteristics, tomorrow at 3 p.m.
+# Here are the loot table, tomorrow at 3 p.m.
